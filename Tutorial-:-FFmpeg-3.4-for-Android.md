@@ -73,6 +73,8 @@ python make_standalone_toolchain.py --arch arm --api 24 --stl=libc++ --install-d
 
 # **Step 3: Build FFmpeg for Android**
 Now copy all build scripts from this repository into FFmpeg folder. Please see below image.
+Link to build script files:
+https://github.com/ejoker88/FFmpeg-3.4-Android
 
 ![](https://github.com/ejoker88/hello-world/blob/master/9.png)
 
