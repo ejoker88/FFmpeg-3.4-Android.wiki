@@ -6,7 +6,7 @@ I wanted to compile FFmpeg 3.4 Version for Android using latest Android NDK. Aft
 
 # **Prerequisite:**
 With Android NDK r16b, now it is very easy to create Android Standalone Toolchain for compilation of libraries. For that, we will need **"Python"** to run **"make_standalone_toolchain.py"** file present inside NDK folder. Generally, Python ships along with Ubuntu OS, but in case it is not available, then please install it.
-By pressing **"Ctrl + Alt + Del"**, you can open terminal windows and then type **"python"** and hit enter. If it shows details about Python (e.g. version) like shown in below image, then it means, it is installed on your system.
+By pressing **"Ctrl + Alt + t"**, you can open terminal windows and then type **"python"** and hit enter. If it shows details about Python (e.g. version) like shown in below image, then it means, it is installed on your system.
 
 ![](https://github.com/ejoker88/hello-world/blob/master/1.png)
 
