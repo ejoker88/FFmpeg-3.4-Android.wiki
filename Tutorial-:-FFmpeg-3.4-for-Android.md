@@ -98,6 +98,3 @@ That’s it! You should have FFmpeg shared libraries [*.so] for all architecture
 ![](https://github.com/ejoker88/hello-world/blob/master/14.png)
 ![](https://github.com/ejoker88/hello-world/blob/master/15.png)
 
-Please check my **YouTube** video also, which I have made for above article! I hope this article helped you!
-
-**YouTube Link:** https://youtu.be/2OGbamEjYhc
